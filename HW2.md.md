@@ -92,9 +92,9 @@ def rdCombined(pA, k):
         chooses.append(A[i])
         del A[i] #選到哪個就刪除哪個，防止隨機選擇到同樣的
     chooses.sort() #由大排到小
-    return chooses # 將函式結果傳出去
+    return chooses 
 
 A = [1,2,3,4,5]
 for _ in range(10):
-    print(rdCombined(A, 3)) #呼喚函式
+    print(rdCombined(A, 3)) 
 ```
