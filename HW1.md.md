@@ -1,5 +1,5 @@
-[題目](https://www.kindsonthegenius.com/data-science/an-mip-problem-with-python-with-constraints-define-with-arrays/)
-
+# [題目](https://www.kindsonthegenius.com/data-science/an-mip-problem-with-python-with-constraints-define-with-arrays/)
+## [不是原創](https://blog.csdn.net/weixin_42644765/article/details/105125414):看懂並改數據。
 ```
 import numpy as np
 import cvxpy as cp
